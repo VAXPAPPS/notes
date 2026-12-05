@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Notes
+Comment=Rich Markdown notes, notebooks, checklists, and live preview for VAXP OS
+Exec=notes
+Icon=notes
+Terminal=false
+Type=Application
+Categories=Office;Utility;TextEditor;
+StartupWMClass=org.vaxp.notes
+
